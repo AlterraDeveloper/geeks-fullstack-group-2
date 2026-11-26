@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Password Checker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <main class="card" data-level="0">
+    <h1>Проверка пароля</h1>
+
+    <div class="field">
+      <input
+        type="password"
+        id="password"
+        class="password-input"
+        placeholder="Введите пароль"
+        autocomplete="off"
+        spellcheck="false"
+        autocapitalize="off">
+      <label class="show-btn" id="show-pswd">Показать пароль</label>
+    </div>
+
+    <input
+      type="text"
+      class="rate"
+      value="Сложность: ?"
+      readonly
+      aria-live="polite">
+
+    <div class="indicators" data-level="0" aria-hidden="true">
+      <span class="dot"></span>
+      <span class="dot"></span>
+      <span class="dot"></span>
+      <span class="dot"></span>
+      <span class="dot"></span>
+    </div>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
